@@ -6,13 +6,19 @@
 
 <br>
 
-<a href="https://myo-suki.github.io/YUKI-bad/">
-  <img src="https://raw.githubusercontent.com/Myo-suki/Myo-suki/main/assets/yuki-bad-preview.svg" alt="Play YUKI-bad — catch Yuki and save the sausage" width="100%">
+## 🍒❄️ CherrySnow
+
+**Roll the snow, build a snowman, dress it up — then start a snowball fight.**
+
+A tiny playable winter game from the CherryFlowers Snow Lab. Grow your snowballs, stack them, add a hat and accessories, and play right in your browser.
+
+<a href="https://myo-suki.github.io/CherrySnow/">
+  <img src="https://raw.githubusercontent.com/Myo-suki/Myo-suki/main/assets/cherry-snow-preview.svg" alt="Play CherrySnow — roll the snow and build a snowman" width="100%">
 </a>
 
 <br><br>
 
-[**PLAY YUKI-bad →**](https://myo-suki.github.io/YUKI-bad/)&nbsp;&nbsp;·&nbsp;&nbsp;[View source](https://github.com/Myo-suki/YUKI-bad)
+[**▶ PLAY CherrySnow**](https://myo-suki.github.io/CherrySnow/)&nbsp;&nbsp;·&nbsp;&nbsp;[Get the code](https://github.com/Myo-suki/CherrySnow)
 
 <br><br>
 
