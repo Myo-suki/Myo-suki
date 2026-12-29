@@ -1,9 +1,6 @@
 <div align="center">
 
 # Myo
-
-•••••••••••••••••••••
-
 <br>
 
 ## CherrySnow
